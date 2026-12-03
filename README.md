@@ -12,8 +12,9 @@ Skin e script del forum **Naruto RPG** (narutorp.forumfree.it), un GDR play by f
 | `forumfree/` | Il codice da incollare nei riquadri di ForumFree | — |
 
 I file arrivano al forum tramite jsDelivr, sempre con una versione fissa
-(il codice dopo `@` nell'indirizzo). Una modifica qui diventa visibile sul forum
-solo quando si aggiorna quel codice nei riquadri HTML di ForumFree.
+(per esempio `@v1` nell'indirizzo, cioè la release "Versione 1").
+Una modifica qui diventa visibile sul forum solo quando si pubblica una nuova
+release (v2, v3, ...) e si aggiorna quel numero nei riquadri HTML di ForumFree.
 
 ## Regole
 

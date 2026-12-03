@@ -1,2 +1,24 @@
 # RPG-2K7
-Skin e script per Naruto RPG (narutorp.forumfree.it)
+
+Skin e script del forum **Naruto RPG** (narutorp.forumfree.it), un GDR play by forum su ForumFree.
+
+## File
+
+| File | Cosa contiene | Dove viene caricato |
+|---|---|---|
+| `nr.css` | Tutta la grafica del forum | Codice HTML "in cima", su tutte le pagine |
+| `nr-home.css` | Grafica della homepage (bacheca, summit dei Kage, registro) | Codice HTML "homepage" |
+| `nr.js` | Impostazioni, motore della skin e funzioni del forum | Codice HTML "in cima", su tutte le pagine |
+| `forumfree/` | Il codice da incollare nei riquadri di ForumFree | — |
+
+I file arrivano al forum tramite jsDelivr, sempre con una versione fissa
+(il codice dopo `@` nell'indirizzo). Una modifica qui diventa visibile sul forum
+solo quando si aggiorna quel codice nei riquadri HTML di ForumFree.
+
+## Regole
+
+- Solo codice: niente immagini o file pesanti in questo progetto.
+- Niente password, chiavi o dati privati: il progetto è pubblico.
+- Le pubblicità e i crediti di ForumFree non vengono toccati.
+
+Codice di Skylark. Tutti i diritti riservati.

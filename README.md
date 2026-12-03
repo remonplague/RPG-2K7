@@ -29,5 +29,7 @@ release (v2, v3, ...) e si aggiorna quel numero nei riquadri HTML di ForumFree.
   caricate in background, "Nuovo arrivato" al posto di "Member".
 - **v3**: "Nuovo arrivato" anche nel profilo; le Terre Minori in homepage
   vengono lette dalla pagina stessa invece di ricaricarla.
+- **v4**: le schede leggono per intero i link lunghi (es. il ritratto);
+  "Ultimo personaggio" al posto di "Ultimo arrivato".
 
 Codice di Skylark. Tutti i diritti riservati.

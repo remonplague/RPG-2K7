@@ -43,5 +43,6 @@ release (v2, v3, ...) e si aggiorna quel numero nei riquadri HTML di ForumFree.
   tutto il sito legge i personaggi da lì con un solo caricamento; lo staff lo
   aggiorna con il tasto "Aggiorna registro".
 - **v10**: il tasto "Aggiorna registro" salva correttamente il messaggio.
+- **v11**: "Lo stato del mondo" in home occupa tutta la larghezza, con tre colonne uguali.
 
 Codice di Skylark. Tutti i diritti riservati.

@@ -1604,6 +1604,11 @@ body#msg .nr3-in{width: 100%!important; max-width: 460px}
 /* ===== Discussioni di gioco: la barra "risposte / visite" è già nel riepilogo ===== */
 .topic.nr3-game .title.bottom{display:none!important}
 
+/* ===== Home, "Lo stato del mondo": le colonne riempiono tutta la larghezza ===== */
+.nr-registry .nr-reg-grid{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))!important}
+.nr-registry .nr-pop-row{grid-template-columns:30px minmax(0,1.25fr) minmax(0,1fr) 24px}
+.nr-registry .nr-pop-name{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+
 /* ===== Notifiche (finestra di ForumFree): righe in stile ===== */
 #notifications-box .notification-container{position:relative;display:flex!important;align-items:center;gap:4px;overflow:visible}
 #notifications-box>.notification-container:not(#notifications-empty):not(#notifications-more){padding:0!important}

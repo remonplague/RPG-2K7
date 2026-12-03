@@ -27,5 +27,7 @@ release (v2, v3, ...) e si aggiorna quel numero nei riquadri HTML di ForumFree.
 - **v1**: tutto il codice spostato da ForumFree a GitHub.
 - **v2**: pulizia: tolte le parti doppie e i resti di W.A.N.D.S., meno pagine
   caricate in background, "Nuovo arrivato" al posto di "Member".
+- **v3**: "Nuovo arrivato" anche nel profilo; le Terre Minori in homepage
+  vengono lette dalla pagina stessa invece di ricaricarla.
 
 Codice di Skylark. Tutti i diritti riservati.

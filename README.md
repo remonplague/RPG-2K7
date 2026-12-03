@@ -36,5 +36,6 @@ release (v2, v3, ...) e si aggiorna quel numero nei riquadri HTML di ForumFree.
   quando si apre lo Schedario.
 - **v6**: il pulsante "Crea forum" di ForumFree diventa un'icona discreta;
   schede, personaggi e lista utenti si ricaricano ogni 30 minuti invece di 10.
+- **v7**: notifiche in stile con la skin (finestra e centro notifiche).
 
 Codice di Skylark. Tutti i diritti riservati.

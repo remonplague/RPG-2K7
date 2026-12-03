@@ -31,5 +31,8 @@ release (v2, v3, ...) e si aggiorna quel numero nei riquadri HTML di ForumFree.
   vengono lette dalla pagina stessa invece di ricaricarla.
 - **v4**: le schede leggono per intero i link lunghi (es. il ritratto);
   "Ultimo personaggio" al posto di "Ultimo arrivato".
+- **v5**: "Tocca a te": turni nelle giocate (barra nella discussione e
+  pannello nella barra in alto); le schede approvate si aggiornano subito
+  quando si apre lo Schedario.
 
 Codice di Skylark. Tutti i diritti riservati.

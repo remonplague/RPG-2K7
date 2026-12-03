@@ -34,5 +34,7 @@ release (v2, v3, ...) e si aggiorna quel numero nei riquadri HTML di ForumFree.
 - **v5**: "Tocca a te": turni nelle giocate (barra nella discussione e
   pannello nella barra in alto); le schede approvate si aggiornano subito
   quando si apre lo Schedario.
+- **v6**: il pulsante "Crea forum" di ForumFree diventa un'icona discreta;
+  schede, personaggi e lista utenti si ricaricano ogni 30 minuti invece di 10.
 
 Codice di Skylark. Tutti i diritti riservati.

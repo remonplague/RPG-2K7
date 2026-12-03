@@ -1595,3 +1595,8 @@ body#msg .nr3-in{width: 100%!important; max-width: 460px}
 .nr-tt-qr{display:inline-flex;align-items:center;gap:4px;margin-left:10px;padding:2px 9px;border:1px solid var(--line3);border-radius:12px;font:700 10px/1.5 var(--f-text);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);vertical-align:middle}
 .nr-tt-qr.is-me{border-color:var(--gold);color:var(--gold-text)}
 @media(max-width:760px){.nr-tt-pop{left:8px!important;right:8px!important;width:auto}.nr-tt-bar .nr-tt-ord{margin-left:0}}
+
+/* ===== Pulsante "Crea il tuo forum" di ForumFree: in stile, ma discreto ===== */
+.menuwrap a.nr-ff-create{opacity:.4;transition:opacity .15s}
+.menuwrap a.nr-ff-create:hover,.menuwrap a.nr-ff-create:focus-visible{opacity:1}
+.menuwrap a.nr-ff-create>:not(.wg-ico){display:none!important}

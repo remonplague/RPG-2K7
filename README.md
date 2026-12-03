@@ -22,4 +22,10 @@ release (v2, v3, ...) e si aggiorna quel numero nei riquadri HTML di ForumFree.
 - Niente password, chiavi o dati privati: il progetto è pubblico.
 - Le pubblicità e i crediti di ForumFree non vengono toccati.
 
+## Versioni
+
+- **v1**: tutto il codice spostato da ForumFree a GitHub.
+- **v2**: pulizia: tolte le parti doppie e i resti di W.A.N.D.S., meno pagine
+  caricate in background, "Nuovo arrivato" al posto di "Member".
+
 Codice di Skylark. Tutti i diritti riservati.

@@ -42,5 +42,6 @@ release (v2, v3, ...) e si aggiorna quel numero nei riquadri HTML di ForumFree.
 - **v9**: Registro dei personaggi (discussione in evidenza nello Schedario):
   tutto il sito legge i personaggi da lì con un solo caricamento; lo staff lo
   aggiorna con il tasto "Aggiorna registro".
+- **v10**: il tasto "Aggiorna registro" salva correttamente il messaggio.
 
 Codice di Skylark. Tutti i diritti riservati.

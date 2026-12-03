@@ -39,5 +39,8 @@ release (v2, v3, ...) e si aggiorna quel numero nei riquadri HTML di ForumFree.
 - **v7**: notifiche in stile con la skin (finestra e centro notifiche).
 - **v8**: notifiche sistemate al passaggio del mouse; nelle giocate la barra
   "risposte / visite" lascia il posto al riepilogo.
+- **v9**: Registro dei personaggi (discussione in evidenza nello Schedario):
+  tutto il sito legge i personaggi da lì con un solo caricamento; lo staff lo
+  aggiorna con il tasto "Aggiorna registro".
 
 Codice di Skylark. Tutti i diritti riservati.
